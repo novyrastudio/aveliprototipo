@@ -1,0 +1,8 @@
+AVELI BEAUTY - loja demonstrativa (STUDIO DAYENU)
+
+Abrir: dois cliques em index.html.
+Publicar: envie o index.html para qualquer hospedagem estática.
+Editar: altere fonte/s.html ou as imagens e rode, dentro de fonte: python3 build.py
+Cupom de teste: AVELI10
+
+Atenção: girl.webp e profile.webp foram recortadas do vídeo de referência. Substitua por fotos com direito de uso antes de divulgar.
